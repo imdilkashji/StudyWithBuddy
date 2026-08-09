@@ -147,3 +147,7 @@ Add `expo-auth-session` and your Web Client ID to `app.json` / auth flow for ful
 ## License
 
 Proprietary — StudyWithBuddy © 2025
+<img width="1918" height="903" alt="Screenshot 2026-08-09 152848" src="https://github.com/user-attachments/assets/b147827e-a7c1-441d-8ac5-14fabf257f30" />
+<img width="1919" height="910" alt="Screenshot 2026-08-09 152906" src="https://github.com/user-attachments/assets/b264d460-46dc-4256-ac59-64eedf8af6fa" />
+<img width="1919" height="908" alt="Screenshot 2026-08-09 152921" src="https://github.com/user-attachments/assets/0bc68dd0-a70f-41ec-952f-7ef188aa3a44" />
+<img width="1889" height="891" alt="Screenshot 2026-08-09 160630" src="https://github.com/user-attachments/assets/19ba71e8-9df0-4bc2-9d39-3c0eb8b155e8" />
