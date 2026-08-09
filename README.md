@@ -140,13 +140,9 @@ firebase deploy --only firestore:rules,storage,functions
 - Rate limiting on Cloud Function endpoints (30 req/min/IP)
 
 ## Google Sign-In
-
 Configure OAuth in Firebase Console → Authentication → Google.
 Add `expo-auth-session` and your Web Client ID to `app.json` / auth flow for full Google login on device.
 
-## License
-
-Proprietary — StudyWithBuddy © 2025
 <img width="1918" height="903" alt="Screenshot 2026-08-09 152848" src="https://github.com/user-attachments/assets/b147827e-a7c1-441d-8ac5-14fabf257f30" />
 <img width="1919" height="910" alt="Screenshot 2026-08-09 152906" src="https://github.com/user-attachments/assets/b264d460-46dc-4256-ac59-64eedf8af6fa" />
 <img width="1919" height="908" alt="Screenshot 2026-08-09 152921" src="https://github.com/user-attachments/assets/0bc68dd0-a70f-41ec-952f-7ef188aa3a44" />
