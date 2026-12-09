@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "studywithbuddy-2"
-  }
+    "default": "studywithbuddy-2",
+    "SWB-PRO": "pwb-pro"
+  },
+  "targets": {},
+  "etags": {}
 }
