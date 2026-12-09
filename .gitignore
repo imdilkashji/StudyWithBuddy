@@ -10,7 +10,7 @@ dist/
 *.orig.*
 web-build/
 .firebase/
-lib/
+backend/functions/lib/
 .env
 .env*.local
 !.env.example
